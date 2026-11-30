@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:44:53.305Z",
+  "generatedAt": "2026-11-30T08:45:44.349Z",
   "repo": "hansai-art/hermesagent.download",
   "total": 1,
   "contributors": [
@@ -2358,12 +2358,12 @@
     }
   ],
   "activity": {
-    "recentCommits30d": 48,
-    "lastCommitAt": "2026-11-28T10:00:13Z"
+    "recentCommits30d": 49,
+    "lastCommitAt": "2026-11-29T10:03:07Z"
   },
   "stars": 0,
   "forks": 0,
-  "openIssues": 66,
+  "openIssues": 68,
   "upstream": {
     "repo": "NousResearch/hermes-agent",
     "total": 40,
@@ -2372,7 +2372,7 @@
         "login": "teknium1",
         "avatar": "https://avatars.githubusercontent.com/u/127238744?v=4",
         "url": "https://github.com/teknium1",
-        "contributions": 30561,
+        "contributions": 30642,
         "name": "Teknium",
         "bio": "Maximize Human Potential",
         "blog": null,
@@ -2438,7 +2438,7 @@
         "login": "alt-glitch",
         "avatar": "https://avatars.githubusercontent.com/u/52913345?v=4",
         "url": "https://github.com/alt-glitch",
-        "contributions": 1313,
+        "contributions": 1317,
         "name": "sidbing",
         "bio": "i like to build things.\r\nsometimes they break.\r\nother times they break other things.",
         "blog": "https://sidb.in",
@@ -2449,7 +2449,7 @@
         "login": "BearHuddleston",
         "avatar": "https://avatars.githubusercontent.com/u/196404565?v=4",
         "url": "https://github.com/BearHuddleston",
-        "contributions": 753,
+        "contributions": 781,
         "name": "Bear Huddleston",
         "bio": "Software Engineer, Product @nousresearch",
         "blog": null,
@@ -2743,17 +2743,6 @@
         "location": "New York"
       },
       {
-        "login": "DavidMetcalfe",
-        "avatar": "https://avatars.githubusercontent.com/u/80915?v=4",
-        "url": "https://github.com/DavidMetcalfe",
-        "contributions": 107,
-        "name": "David Metcalfe",
-        "bio": "Improving employee productivity by automating processes and enhancing tools. Often found hovering at the intersection of design and technology.",
-        "blog": null,
-        "company": null,
-        "location": "Canada"
-      },
-      {
         "login": "LeonSGP43",
         "avatar": "https://avatars.githubusercontent.com/u/154585401?v=4",
         "url": "https://github.com/LeonSGP43",
@@ -2763,6 +2752,17 @@
         "blog": null,
         "company": null,
         "location": null
+      },
+      {
+        "login": "DavidMetcalfe",
+        "avatar": "https://avatars.githubusercontent.com/u/80915?v=4",
+        "url": "https://github.com/DavidMetcalfe",
+        "contributions": 107,
+        "name": "David Metcalfe",
+        "bio": "Improving employee productivity by automating processes and enhancing tools. Often found hovering at the intersection of design and technology.",
+        "blog": null,
+        "company": null,
+        "location": "Canada"
       },
       {
         "login": "TakeshiTGAL",
