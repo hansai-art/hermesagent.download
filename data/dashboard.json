@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:15:38.244Z",
+  "generatedAt": "2026-12-05T08:07:23.139Z",
   "content": {
     "total": 393,
     "byStatus": {
@@ -122,8 +122,8 @@
     "total": 1,
     "stars": 0,
     "forks": 0,
-    "recentCommits30d": 50,
-    "lastCommitAt": "2026-12-03T00:08:33Z",
+    "recentCommits30d": 48,
+    "lastCommitAt": "2026-12-04T01:15:38Z",
     "top": [
       {
         "login": "hansai-art",
@@ -137,6 +137,6 @@
   "upstream": {
     "lastReleaseTag": "v0.23.6",
     "checkedAt": "2026-12-03T00:08:33.794Z",
-    "daysSinceCheck": 1
+    "daysSinceCheck": 2
   }
 }
