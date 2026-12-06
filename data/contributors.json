@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:07:23.017Z",
+  "generatedAt": "2026-12-06T07:53:16.099Z",
   "repo": "hansai-art/hermesagent.download",
   "total": 1,
   "contributors": [
@@ -2358,12 +2358,12 @@
     }
   ],
   "activity": {
-    "recentCommits30d": 48,
-    "lastCommitAt": "2026-12-04T01:15:38Z"
+    "recentCommits30d": 49,
+    "lastCommitAt": "2026-12-05T10:25:12Z"
   },
   "stars": 0,
   "forks": 0,
-  "openIssues": 74,
+  "openIssues": 75,
   "upstream": {
     "repo": "NousResearch/hermes-agent",
     "total": 40,
@@ -2372,7 +2372,7 @@
         "login": "teknium1",
         "avatar": "https://avatars.githubusercontent.com/u/127238744?v=4",
         "url": "https://github.com/teknium1",
-        "contributions": 32019,
+        "contributions": 32174,
         "name": "Teknium",
         "bio": "Maximize Human Potential",
         "blog": null,
@@ -2383,7 +2383,7 @@
         "login": "kshitijk4poor",
         "avatar": "https://avatars.githubusercontent.com/u/82637225?v=4",
         "url": "https://github.com/kshitijk4poor",
-        "contributions": 6156,
+        "contributions": 6188,
         "name": "kshitij",
         "bio": "agents @NousResearch | gsoc'24 @honeynet",
         "blog": "https://www.kshitij.md",
@@ -2416,7 +2416,7 @@
         "login": "c2h5oh",
         "avatar": "https://avatars.githubusercontent.com/u/446070?v=4",
         "url": "https://github.com/c2h5oh",
-        "contributions": 2032,
+        "contributions": 2069,
         "name": "Maciej Lisiewski",
         "bio": null,
         "blog": null,
@@ -2427,7 +2427,7 @@
         "login": "unsupportedpastels",
         "avatar": "https://avatars.githubusercontent.com/u/274530371?v=4",
         "url": "https://github.com/unsupportedpastels",
-        "contributions": 1712,
+        "contributions": 1745,
         "name": "Mark S.",
         "bio": "Security Engineer | AI, infrastructure & vulnerability management | CISSP",
         "blog": null,
@@ -2449,7 +2449,7 @@
         "login": "BearHuddleston",
         "avatar": "https://avatars.githubusercontent.com/u/196404565?v=4",
         "url": "https://github.com/BearHuddleston",
-        "contributions": 1206,
+        "contributions": 1429,
         "name": "Bear Huddleston",
         "bio": "Software Engineer, Product @nousresearch",
         "blog": null,
@@ -2465,6 +2465,17 @@
         "bio": null,
         "blog": null,
         "company": null,
+        "location": null
+      },
+      {
+        "login": "ghgoodreau",
+        "avatar": "https://avatars.githubusercontent.com/u/25194960?v=4",
+        "url": "https://github.com/ghgoodreau",
+        "contributions": 694,
+        "name": "hunty",
+        "bio": "senior software engineer, pilot",
+        "blog": "https://buildingcastl.es",
+        "company": "MetaMask",
         "location": null
       },
       {
@@ -2490,21 +2501,10 @@
         "location": null
       },
       {
-        "login": "ghgoodreau",
-        "avatar": "https://avatars.githubusercontent.com/u/25194960?v=4",
-        "url": "https://github.com/ghgoodreau",
-        "contributions": 676,
-        "name": "hunty",
-        "bio": "senior software engineer, pilot",
-        "blog": "https://buildingcastl.es",
-        "company": "MetaMask",
-        "location": null
-      },
-      {
         "login": "jquesnelle",
         "avatar": "https://avatars.githubusercontent.com/u/687076?v=4",
         "url": "https://github.com/jquesnelle",
-        "contributions": 579,
+        "contributions": 581,
         "name": "Jeffrey Quesnelle",
         "bio": "Co-Founder/CTO, Nous Research",
         "blog": "http://jeffq.com",
@@ -2570,7 +2570,7 @@
         "login": "xxxigm",
         "avatar": "https://avatars.githubusercontent.com/u/54813621?v=4",
         "url": "https://github.com/xxxigm",
-        "contributions": 322,
+        "contributions": 324,
         "name": null,
         "bio": "I am constantly pushing myself to work harder and improve my skills every day.",
         "blog": null,
