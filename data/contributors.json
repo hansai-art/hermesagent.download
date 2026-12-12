@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:27:53.832Z",
+  "generatedAt": "2026-12-12T14:56:37.440Z",
   "repo": "hansai-art/hermesagent.download",
   "total": 1,
   "contributors": [
@@ -2358,12 +2358,12 @@
     }
   ],
   "activity": {
-    "recentCommits30d": 50,
-    "lastCommitAt": "2026-12-10T16:38:17Z"
+    "recentCommits30d": 51,
+    "lastCommitAt": "2026-12-11T17:53:20Z"
   },
   "stars": 0,
   "forks": 0,
-  "openIssues": 80,
+  "openIssues": 83,
   "upstream": {
     "repo": "NousResearch/hermes-agent",
     "total": 40,
@@ -2372,7 +2372,7 @@
         "login": "teknium1",
         "avatar": "https://avatars.githubusercontent.com/u/127238744?v=4",
         "url": "https://github.com/teknium1",
-        "contributions": 33132,
+        "contributions": 33649,
         "name": "Teknium",
         "bio": "Maximize Human Potential",
         "blog": null,
@@ -2383,7 +2383,7 @@
         "login": "kshitijk4poor",
         "avatar": "https://avatars.githubusercontent.com/u/82637225?v=4",
         "url": "https://github.com/kshitijk4poor",
-        "contributions": 6375,
+        "contributions": 6380,
         "name": "kshitij",
         "bio": "agents @NousResearch | gsoc'24 @honeynet",
         "blog": "https://www.kshitij.md",
@@ -2405,7 +2405,7 @@
         "login": "c2h5oh",
         "avatar": "https://avatars.githubusercontent.com/u/446070?v=4",
         "url": "https://github.com/c2h5oh",
-        "contributions": 3022,
+        "contributions": 3028,
         "name": "Maciej Lisiewski",
         "bio": null,
         "blog": null,
@@ -2427,7 +2427,7 @@
         "login": "unsupportedpastels",
         "avatar": "https://avatars.githubusercontent.com/u/274530371?v=4",
         "url": "https://github.com/unsupportedpastels",
-        "contributions": 2202,
+        "contributions": 2281,
         "name": "Mark S.",
         "bio": "Security Engineer | AI, infrastructure & vulnerability management | CISSP",
         "blog": null,
@@ -2438,7 +2438,7 @@
         "login": "BearHuddleston",
         "avatar": "https://avatars.githubusercontent.com/u/196404565?v=4",
         "url": "https://github.com/BearHuddleston",
-        "contributions": 1963,
+        "contributions": 1974,
         "name": "Bear Huddleston",
         "bio": "Staff Engineer, Core @nousresearch",
         "blog": null,
@@ -2460,7 +2460,7 @@
         "login": "ghgoodreau",
         "avatar": "https://avatars.githubusercontent.com/u/25194960?v=4",
         "url": "https://github.com/ghgoodreau",
-        "contributions": 783,
+        "contributions": 789,
         "name": "hunty",
         "bio": "senior software engineer, pilot",
         "blog": "https://buildingcastl.es",
@@ -2471,7 +2471,7 @@
         "login": "yoniebans",
         "avatar": "https://avatars.githubusercontent.com/u/5584832?v=4",
         "url": "https://github.com/yoniebans",
-        "contributions": 745,
+        "contributions": 746,
         "name": "jonny",
         "bio": null,
         "blog": null,
@@ -2526,7 +2526,7 @@
         "login": "helix4u",
         "avatar": "https://avatars.githubusercontent.com/u/4317663?v=4",
         "url": "https://github.com/helix4u",
-        "contributions": 426,
+        "contributions": 468,
         "name": "Gille",
         "bio": "Feel free to fix my mostly \"vibe coded\" code. I'm not a formally developer. I just tinker. \r\nBtw, I don't DM on Discord. Someone looks like me DMing you? Report",
         "blog": "http://promptmeharder.com/",
@@ -2545,17 +2545,6 @@
         "location": null
       },
       {
-        "login": "JoaoMarcos44",
-        "avatar": "https://avatars.githubusercontent.com/u/87440198?v=4",
-        "url": "https://github.com/JoaoMarcos44",
-        "contributions": 331,
-        "name": "Dias",
-        "bio": "私は時々物を壊すのが好きで、時々物を建てるのが好きだ。",
-        "blog": null,
-        "company": null,
-        "location": "Brazil-Fortaleza"
-      },
-      {
         "login": "KoNit-K",
         "avatar": "https://avatars.githubusercontent.com/u/124019182?v=4",
         "url": "https://github.com/KoNit-K",
@@ -2565,6 +2554,17 @@
         "blog": null,
         "company": null,
         "location": "Remote"
+      },
+      {
+        "login": "JoaoMarcos44",
+        "avatar": "https://avatars.githubusercontent.com/u/87440198?v=4",
+        "url": "https://github.com/JoaoMarcos44",
+        "contributions": 331,
+        "name": "Dias",
+        "bio": "私は時々物を壊すのが好きで、時々物を建てるのが好きだ。",
+        "blog": null,
+        "company": null,
+        "location": "Brazil-Fortaleza"
       },
       {
         "login": "xxxigm",
@@ -2636,7 +2636,7 @@
         "login": "100yenadmin",
         "avatar": "https://avatars.githubusercontent.com/u/239388517?v=4",
         "url": "https://github.com/100yenadmin",
-        "contributions": 230,
+        "contributions": 231,
         "name": "EVA",
         "bio": "Lead Engineer @electricsheephq ⚡️🐑",
         "blog": "https://www.electricsheephq.com",
@@ -2647,7 +2647,7 @@
         "login": "kvnloo",
         "avatar": "https://avatars.githubusercontent.com/u/7121943?v=4",
         "url": "https://github.com/kvnloo",
-        "contributions": 203,
+        "contributions": 204,
         "name": "Kevin Rajan",
         "bio": "cultivating human flourishing",
         "blog": null,
@@ -2719,6 +2719,17 @@
         "blog": "https://briandevans.com",
         "company": "bde.io",
         "location": null
+      },
+      {
+        "login": "geoza2000",
+        "avatar": "https://avatars.githubusercontent.com/u/21243143?v=4",
+        "url": "https://github.com/geoza2000",
+        "contributions": 144,
+        "name": "George Zaimis",
+        "bio": null,
+        "blog": null,
+        "company": null,
+        "location": "Athens, Geeece"
       },
       {
         "login": "kokhlo",
@@ -2795,17 +2806,6 @@
         "bio": null,
         "blog": null,
         "company": "@shl0ms",
-        "location": null
-      },
-      {
-        "login": "webtecnica",
-        "avatar": "https://avatars.githubusercontent.com/u/75556242?v=4",
-        "url": "https://github.com/webtecnica",
-        "contributions": 90,
-        "name": null,
-        "bio": null,
-        "blog": null,
-        "company": null,
         "location": null
       }
     ]

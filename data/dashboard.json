@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:27:53.935Z",
+  "generatedAt": "2026-12-12T14:56:37.558Z",
   "content": {
     "total": 393,
     "byStatus": {
@@ -122,8 +122,8 @@
     "total": 1,
     "stars": 0,
     "forks": 0,
-    "recentCommits30d": 50,
-    "lastCommitAt": "2026-12-10T16:38:17Z",
+    "recentCommits30d": 51,
+    "lastCommitAt": "2026-12-11T17:53:20Z",
     "top": [
       {
         "login": "hansai-art",
@@ -135,8 +135,8 @@
     ]
   },
   "upstream": {
-    "lastReleaseTag": "canary.20261210T065530Z-v1.0.0",
-    "checkedAt": "2026-12-10T16:38:17.246Z",
+    "lastReleaseTag": "v1.0.2",
+    "checkedAt": "2026-12-11T17:53:20.959Z",
     "daysSinceCheck": 0
   }
 }
