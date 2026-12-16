@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:41:28.170Z",
+  "generatedAt": "2026-12-16T11:49:24.204Z",
   "repo": "hansai-art/hermesagent.download",
   "total": 1,
   "contributors": [
@@ -2359,11 +2359,11 @@
   ],
   "activity": {
     "recentCommits30d": 51,
-    "lastCommitAt": "2026-12-14T17:04:07Z"
+    "lastCommitAt": "2026-12-15T21:25:50Z"
   },
   "stars": 0,
   "forks": 0,
-  "openIssues": 92,
+  "openIssues": 94,
   "upstream": {
     "repo": "NousResearch/hermes-agent",
     "total": 40,
@@ -2372,7 +2372,7 @@
         "login": "teknium1",
         "avatar": "https://avatars.githubusercontent.com/u/127238744?v=4",
         "url": "https://github.com/teknium1",
-        "contributions": 34556,
+        "contributions": 34659,
         "name": "Teknium",
         "bio": "Maximize Human Potential",
         "blog": null,
@@ -2383,7 +2383,7 @@
         "login": "kshitijk4poor",
         "avatar": "https://avatars.githubusercontent.com/u/82637225?v=4",
         "url": "https://github.com/kshitijk4poor",
-        "contributions": 6468,
+        "contributions": 6500,
         "name": "kshitij",
         "bio": "agents @NousResearch | gsoc'24 @honeynet",
         "blog": "https://www.kshitij.md",
@@ -2405,7 +2405,7 @@
         "login": "c2h5oh",
         "avatar": "https://avatars.githubusercontent.com/u/446070?v=4",
         "url": "https://github.com/c2h5oh",
-        "contributions": 3244,
+        "contributions": 3284,
         "name": "Maciej Lisiewski",
         "bio": null,
         "blog": null,
@@ -2427,7 +2427,7 @@
         "login": "unsupportedpastels",
         "avatar": "https://avatars.githubusercontent.com/u/274530371?v=4",
         "url": "https://github.com/unsupportedpastels",
-        "contributions": 2292,
+        "contributions": 2296,
         "name": "Mark S.",
         "bio": "Security Engineer | AI, infrastructure & vulnerability management | CISSP",
         "blog": null,
@@ -2438,7 +2438,7 @@
         "login": "BearHuddleston",
         "avatar": "https://avatars.githubusercontent.com/u/196404565?v=4",
         "url": "https://github.com/BearHuddleston",
-        "contributions": 2005,
+        "contributions": 2019,
         "name": "Bear Huddleston",
         "bio": "Staff Engineer, Core @nousresearch",
         "blog": null,
@@ -2449,7 +2449,7 @@
         "login": "alt-glitch",
         "avatar": "https://avatars.githubusercontent.com/u/52913345?v=4",
         "url": "https://github.com/alt-glitch",
-        "contributions": 1524,
+        "contributions": 1525,
         "name": "sidbing",
         "bio": "i like to build things.\r\nsometimes they break.\r\nother times they break other things.",
         "blog": "https://sidb.in",
@@ -2460,7 +2460,7 @@
         "login": "ghgoodreau",
         "avatar": "https://avatars.githubusercontent.com/u/25194960?v=4",
         "url": "https://github.com/ghgoodreau",
-        "contributions": 802,
+        "contributions": 811,
         "name": "hunty",
         "bio": "senior software engineer, pilot",
         "blog": "https://buildingcastl.es",
@@ -2479,22 +2479,22 @@
         "location": null
       },
       {
-        "login": "liuhao1024",
-        "avatar": "https://avatars.githubusercontent.com/u/11816344?v=4",
-        "url": "https://github.com/liuhao1024",
-        "contributions": 694,
-        "name": "liuhao1024",
+        "login": "benbarclay",
+        "avatar": "https://avatars.githubusercontent.com/u/413810?v=4",
+        "url": "https://github.com/benbarclay",
+        "contributions": 702,
+        "name": "Ben Barclay",
         "bio": null,
         "blog": null,
         "company": null,
         "location": null
       },
       {
-        "login": "benbarclay",
-        "avatar": "https://avatars.githubusercontent.com/u/413810?v=4",
-        "url": "https://github.com/benbarclay",
-        "contributions": 689,
-        "name": "Ben Barclay",
+        "login": "liuhao1024",
+        "avatar": "https://avatars.githubusercontent.com/u/11816344?v=4",
+        "url": "https://github.com/liuhao1024",
+        "contributions": 694,
+        "name": "liuhao1024",
         "bio": null,
         "blog": null,
         "company": null,
@@ -2545,17 +2545,6 @@
         "location": null
       },
       {
-        "login": "JoaoMarcos44",
-        "avatar": "https://avatars.githubusercontent.com/u/87440198?v=4",
-        "url": "https://github.com/JoaoMarcos44",
-        "contributions": 331,
-        "name": "Dias",
-        "bio": "私は時々物を壊すのが好きで、時々物を建てるのが好きだ。",
-        "blog": null,
-        "company": null,
-        "location": "Brazil-Fortaleza"
-      },
-      {
         "login": "KoNit-K",
         "avatar": "https://avatars.githubusercontent.com/u/124019182?v=4",
         "url": "https://github.com/KoNit-K",
@@ -2565,6 +2554,17 @@
         "blog": null,
         "company": null,
         "location": "Remote"
+      },
+      {
+        "login": "JoaoMarcos44",
+        "avatar": "https://avatars.githubusercontent.com/u/87440198?v=4",
+        "url": "https://github.com/JoaoMarcos44",
+        "contributions": 331,
+        "name": "Dias",
+        "bio": "私は時々物を壊すのが好きで、時々物を建てるのが好きだ。",
+        "blog": null,
+        "company": null,
+        "location": "Brazil-Fortaleza"
       },
       {
         "login": "xxxigm",
@@ -2658,7 +2658,7 @@
         "login": "kvnloo",
         "avatar": "https://avatars.githubusercontent.com/u/7121943?v=4",
         "url": "https://github.com/kvnloo",
-        "contributions": 205,
+        "contributions": 208,
         "name": "Kevin Rajan",
         "bio": "cultivating human flourishing",
         "blog": null,
@@ -2792,9 +2792,9 @@
         "url": "https://github.com/TakeshiTGAL",
         "contributions": 100,
         "name": null,
-        "bio": "Builder of vet402. Runs @gensyn_japan. ETHOnline 2026 prize winner.",
+        "bio": "I build tools AI agents can call. 42 plugins in the Hermes Agent catalog, 85 PRs merged. ETHOnline 2026 prize winner. Circle Arc Microgrants grantee.",
         "blog": "https://vet402.com",
-        "company": null,
+        "company": "vet402",
         "location": null
       },
       {
