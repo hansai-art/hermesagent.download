@@ -100,3 +100,9 @@ Phase 3 的 pipelines 會監看上游 release,自動標記過期文章並開 iss
 
 - 內容:[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant)
 - 程式碼:MIT
+
+---
+
+**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
+
+教學文章：[Hermes Agent 是什麼？教學、費用、本地模型硬體需求與 Ollama 指南](https://www.techhanlin.tw/hermes-agent-guide-vs-openclaw-security-local-model/)
