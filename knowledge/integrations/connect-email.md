@@ -5,8 +5,8 @@ date: 2026-12-18
 subcategory: "email"
 human_reviewed: false
 upstream_refs:
-  - "https://hermesagent.com/docs/user-guide/messaging/email"
-  - "https://hermesagent.com/docs/user-guide/messaging"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/email"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/messaging"
 tags:
   - "email"
   - "integrations"
