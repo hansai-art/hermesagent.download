@@ -5,8 +5,8 @@ date: 2026-12-18
 subcategory: "allowlist"
 human_reviewed: false
 upstream_refs:
-  - "https://hermesagent.com/docs/user-guide/messaging"
-  - "https://hermesagent.com/docs/user-guide/security"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/messaging"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/security"
 tags:
   - "allowlist"
   - "security"
