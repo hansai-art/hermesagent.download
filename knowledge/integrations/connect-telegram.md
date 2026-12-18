@@ -5,9 +5,9 @@ date: 2026-12-18
 subcategory: "telegram"
 human_reviewed: false
 upstream_refs:
-  - "https://hermesagent.com/docs/user-guide/messaging/telegram"
-  - "https://hermesagent.com/docs/user-guide/messaging"
-  - "https://hermesagent.com/docs/guides/migrate-from-openclaw"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/telegram"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/messaging"
+  - "https://hermes-agent.nousresearch.com/docs/guides/migrate-from-openclaw"
 tags:
   - "telegram"
   - "integrations"
@@ -206,6 +206,6 @@ Hermes 啟動時會自動註冊指令選單,但為了讓 Telegram 穩定接受,*
 - WSL 使用者要怎麼讓它常駐 → [WSL2 完整教學](/install/wsl2/)
 - 想讓 agent 用上外部工具 → [接上你的第一個 MCP](/integrations/connect-first-mcp/)
 
-[^1]: Nous Research, Telegram:https://hermesagent.com/docs/user-guide/messaging/telegram (2026-12-18 存取)。含 Create with QR 與 Team Gateway、BotFather 建立流程與 `/revoke`、數字 ID 查詢(@userinfobot / @get_id_bot)、`hermes gateway setup` 與 `TELEGRAM_BOT_TOKEN` / `TELEGRAM_ALLOWED_USERS` 設定、隱私模式與群組授權(`TELEGRAM_GROUP_ALLOWED_USERS` / `TELEGRAM_GROUP_ALLOWED_CHATS`)、`require_mention`、指令選單上限 60 與 inline mode、離線訊息佇列 24 小時、20 MB 檔案上限、polling conflict 排解
-[^2]: Nous Research, Messaging Gateway:https://hermesagent.com/docs/user-guide/messaging (2026-12-18 存取)。含預設拒絕未授權使用者、DM 配對(`hermes pairing approve`、配對碼 1 小時過期)、`GATEWAY_ALLOW_ALL_USERS` 警告、`hermes gateway install` 系統服務、紀錄檔位置、20 多個訊息平台
-[^3]: Nous Research, Migrate from OpenClaw:https://hermesagent.com/docs/guides/migrate-from-openclaw (2026-12-18 存取)。含 `hermes migrate openclaw` / `agent-importers` plugin、Telegram allowlist 與 token 的搬移對應、`--migrate-secrets` 才搬秘密
+[^1]: Nous Research, Telegram:https://hermes-agent.nousresearch.com/docs/user-guide/messaging/telegram (2026-12-18 存取)。含 Create with QR 與 Team Gateway、BotFather 建立流程與 `/revoke`、數字 ID 查詢(@userinfobot / @get_id_bot)、`hermes gateway setup` 與 `TELEGRAM_BOT_TOKEN` / `TELEGRAM_ALLOWED_USERS` 設定、隱私模式與群組授權(`TELEGRAM_GROUP_ALLOWED_USERS` / `TELEGRAM_GROUP_ALLOWED_CHATS`)、`require_mention`、指令選單上限 60 與 inline mode、離線訊息佇列 24 小時、20 MB 檔案上限、polling conflict 排解
+[^2]: Nous Research, Messaging Gateway:https://hermes-agent.nousresearch.com/docs/user-guide/messaging (2026-12-18 存取)。含預設拒絕未授權使用者、DM 配對(`hermes pairing approve`、配對碼 1 小時過期)、`GATEWAY_ALLOW_ALL_USERS` 警告、`hermes gateway install` 系統服務、紀錄檔位置、20 多個訊息平台
+[^3]: Nous Research, Migrate from OpenClaw:https://hermes-agent.nousresearch.com/docs/guides/migrate-from-openclaw (2026-12-18 存取)。含 `hermes migrate openclaw` / `agent-importers` plugin、Telegram allowlist 與 token 的搬移對應、`--migrate-secrets` 才搬秘密
