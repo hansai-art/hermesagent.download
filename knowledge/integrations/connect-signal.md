@@ -5,8 +5,8 @@ date: 2026-12-18
 subcategory: "signal"
 human_reviewed: false
 upstream_refs:
-  - "https://hermesagent.com/docs/user-guide/messaging/signal"
-  - "https://hermesagent.com/docs/user-guide/messaging"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/signal"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/messaging"
 tags:
   - "signal"
   - "integrations"
