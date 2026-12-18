@@ -5,8 +5,8 @@ date: 2026-12-18
 subcategory: "slack"
 human_reviewed: false
 upstream_refs:
-  - "https://hermesagent.com/docs/user-guide/messaging/slack"
-  - "https://hermesagent.com/docs/user-guide/messaging"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/slack"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/messaging"
 tags:
   - "slack"
   - "integrations"
