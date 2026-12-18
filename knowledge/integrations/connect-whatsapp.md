@@ -5,8 +5,8 @@ date: 2026-12-18
 subcategory: "whatsapp"
 human_reviewed: false
 upstream_refs:
-  - "https://hermesagent.com/docs/user-guide/messaging/whatsapp"
-  - "https://hermesagent.com/docs/user-guide/messaging/whatsapp-cloud"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/whatsapp"
+  - "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/whatsapp-cloud"
 tags:
   - "whatsapp"
   - "integrations"
