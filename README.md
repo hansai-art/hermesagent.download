@@ -20,15 +20,15 @@
 
 | 指標 | 數字 |
 |---|---|
-| 📄 文章總數 | 395 |
-| ✅ 已發布 | 341 |
+| 📄 文章總數 | 405 |
+| ✅ 已發布 | 352 |
 | 🔗 有官方來源 | 100% |
 | 🔍 近期實測驗證 | 0 |
-| 👥 貢獻者 | 1 |
+| 👥 貢獻者 | 2 |
 | ⭐ GitHub Stars | 0 |
-| 🔨 近 30 天更新 | 53 |
+| 🔨 近 30 天更新 | 72 |
 
-<sub>每日自動更新.最後更新 2026-12-17.原始資料:[/api/stats.json](https://hermesagent.download/api/stats.json)</sub>
+<sub>每日自動更新.最後更新 2026-12-19.原始資料:[/api/stats.json](https://hermesagent.download/api/stats.json)</sub>
 
 <!-- STATS:END -->
 

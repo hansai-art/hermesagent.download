@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T06:14:06.793Z",
+  "generatedAt": "2026-12-19T05:30:09.803Z",
   "counts": {
-    "gaps": 8,
+    "gaps": 7,
     "verify": 0,
     "cite": 0,
     "drafts": 0
@@ -22,14 +22,6 @@
       "title": "模型與 API 設定:目前只有 0 篇",
       "hint": "OpenRouter、Anthropic、Gemini、Ollama 與本地模型的設定教學",
       "url": "/config/"
-    },
-    {
-      "type": "gap",
-      "category": "integrations",
-      "emoji": "🔌",
-      "title": "生態整合:目前只有 0 篇",
-      "hint": "Telegram、Slack、MCP 與其他平台的整合方式",
-      "url": "/integrations/"
     },
     {
       "type": "gap",

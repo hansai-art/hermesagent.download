@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T06:14:06.706Z",
+  "generatedAt": "2026-12-19T05:30:09.654Z",
   "content": {
-    "total": 393,
+    "total": 403,
     "byStatus": {
-      "published": 341,
-      "outdated": 52,
+      "published": 352,
+      "outdated": 51,
       "archived": 2
     },
     "byCategory": [
@@ -26,14 +26,14 @@
         "slug": "skills",
         "emoji": "🧩",
         "name": "技能目錄",
-        "count": 4,
+        "count": 5,
         "needsHelp": false
       },
       {
         "slug": "integrations",
         "emoji": "🔌",
         "name": "生態整合",
-        "count": 3,
+        "count": 12,
         "needsHelp": false
       },
       {
@@ -100,43 +100,50 @@
     ]
   },
   "credibility": {
-    "withSources": 393,
+    "withSources": 403,
     "withSourcesPct": 100,
     "footnotes": 258,
     "verifiedFresh": 0,
-    "verifiedStale": 52,
-    "neverVerified": 0,
+    "verifiedStale": 51,
+    "neverVerified": 10,
     "freshnessThresholdDays": 90
   },
   "editorial": {
-    "substantial": 82,
-    "citationCoverage": 61,
+    "substantial": 92,
+    "citationCoverage": 54,
     "citationCovered": 50,
-    "followableCoverage": 100,
+    "followableCoverage": 74,
     "followableCovered": 26,
-    "teachingWithCode": 26,
+    "teachingWithCode": 35,
     "humanReviewed": 1,
     "humanReviewedPct": 0
   },
   "activity": {
-    "total": 1,
+    "total": 2,
     "stars": 0,
     "forks": 0,
-    "recentCommits30d": 53,
-    "lastCommitAt": "2026-12-16T13:19:27Z",
+    "recentCommits30d": 72,
+    "lastCommitAt": "2026-12-18T16:04:35Z",
     "top": [
       {
         "login": "hansai-art",
         "avatar": "https://avatars.githubusercontent.com/u/132933660?v=4",
         "url": "https://github.com/hansai-art",
-        "contributions": 115,
-        "articleCount": 390
+        "contributions": 134,
+        "articleCount": 400
+      },
+      {
+        "login": "claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?v=4",
+        "url": "https://github.com/claude",
+        "contributions": 1,
+        "articleCount": 0
       }
     ]
   },
   "upstream": {
-    "lastReleaseTag": "canary.20261216T064443Z-v1.0.4",
-    "checkedAt": "2026-12-16T13:19:27.249Z",
+    "lastReleaseTag": "v1.0.7",
+    "checkedAt": "2026-12-18T07:55:03.501Z",
     "daysSinceCheck": 0
   }
 }

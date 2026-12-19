@@ -1,19 +1,85 @@
 {
-  "generatedAt": "2026-12-17T06:14:06.609Z",
+  "generatedAt": "2026-12-19T05:30:09.500Z",
   "repo": "hansai-art/hermesagent.download",
-  "total": 1,
+  "total": 2,
   "contributors": [
     {
       "login": "hansai-art",
       "avatar": "https://avatars.githubusercontent.com/u/132933660?v=4",
       "url": "https://github.com/hansai-art",
-      "contributions": 115,
+      "contributions": 134,
       "name": "Hans",
       "bio": "Taiwanese AI Animation Director with 14+ years in motion design and advertising. Partnered with global brands including TSMC, Samsung, and ASUS.",
       "blog": "https://www.techhanlin.tw",
       "company": "Group.G",
       "location": "Taipai",
       "articles": [
+        {
+          "slug": "connect-matrix",
+          "category": "integrations",
+          "title": "新手教學:讓 Hermes 在 Matrix 上跟你對話",
+          "url": "/integrations/connect-matrix/"
+        },
+        {
+          "slug": "connect-teams",
+          "category": "integrations",
+          "title": "新手教學:讓 Hermes 在 Microsoft Teams 上跟你對話",
+          "url": "/integrations/connect-teams/"
+        },
+        {
+          "slug": "connect-telegram",
+          "category": "integrations",
+          "title": "新手教學:讓 Hermes 在 Telegram 上跟你對話",
+          "url": "/integrations/connect-telegram/"
+        },
+        {
+          "slug": "connect-whatsapp",
+          "category": "integrations",
+          "title": "新手教學:讓 Hermes 在 WhatsApp 上跟你對話(先看封號風險)",
+          "url": "/integrations/connect-whatsapp/"
+        },
+        {
+          "slug": "allowlist-overview",
+          "category": "integrations",
+          "title": "跨平台總覽:誰能跟你的 Hermes 說話(allowlist 與 DM 配對)",
+          "url": "/integrations/allowlist-overview/"
+        },
+        {
+          "slug": "connect-signal",
+          "category": "integrations",
+          "title": "新手教學:讓 Hermes 在 Signal 上跟你對話",
+          "url": "/integrations/connect-signal/"
+        },
+        {
+          "slug": "connect-email",
+          "category": "integrations",
+          "title": "新手教學:讓 Hermes 用 Email 跟你對話",
+          "url": "/integrations/connect-email/"
+        },
+        {
+          "slug": "connect-slack",
+          "category": "integrations",
+          "title": "新手教學:讓 Hermes 在 Slack 上跟你對話",
+          "url": "/integrations/connect-slack/"
+        },
+        {
+          "slug": "connect-discord",
+          "category": "integrations",
+          "title": "新手教學:讓 Hermes 在 Discord 上跟你對話",
+          "url": "/integrations/connect-discord/"
+        },
+        {
+          "slug": "ai-short-video-storyboard",
+          "category": "skills",
+          "title": "社群 Skill:AI 短影音企劃與分鏡(ai-short-video-storyboard)",
+          "url": "/skills/ai-short-video-storyboard/"
+        },
+        {
+          "slug": "connect-line",
+          "category": "integrations",
+          "title": "新手教學:讓 Hermes 在 LINE 上跟你對話",
+          "url": "/integrations/connect-line/"
+        },
         {
           "slug": "v2026-8-27",
           "category": "releases",
@@ -235,12 +301,6 @@
           "category": "install",
           "title": "第一次在 Mac 上安裝 Hermes Agent",
           "url": "/install/macos/"
-        },
-        {
-          "slug": "connect-telegram",
-          "category": "integrations",
-          "title": "新手教學:讓 Hermes 在 Telegram 上跟你對話",
-          "url": "/integrations/connect-telegram/"
         },
         {
           "slug": "recommended-mcp",
@@ -2355,15 +2415,27 @@
           "url": "/skills/skills-mcp-overview/"
         }
       ]
+    },
+    {
+      "login": "claude",
+      "avatar": "https://avatars.githubusercontent.com/u/81847?v=4",
+      "url": "https://github.com/claude",
+      "contributions": 1,
+      "name": "Claude",
+      "bio": null,
+      "blog": "https://anthropic.com/claude-code",
+      "company": "@anthropics",
+      "location": null,
+      "articles": []
     }
   ],
   "activity": {
-    "recentCommits30d": 53,
-    "lastCommitAt": "2026-12-16T13:19:27Z"
+    "recentCommits30d": 72,
+    "lastCommitAt": "2026-12-18T16:04:35Z"
   },
   "stars": 0,
   "forks": 0,
-  "openIssues": 95,
+  "openIssues": 101,
   "upstream": {
     "repo": "NousResearch/hermes-agent",
     "total": 40,
@@ -2372,7 +2444,7 @@
         "login": "teknium1",
         "avatar": "https://avatars.githubusercontent.com/u/127238744?v=4",
         "url": "https://github.com/teknium1",
-        "contributions": 34753,
+        "contributions": 35081,
         "name": "Teknium",
         "bio": "Maximize Human Potential",
         "blog": null,
@@ -2383,7 +2455,7 @@
         "login": "kshitijk4poor",
         "avatar": "https://avatars.githubusercontent.com/u/82637225?v=4",
         "url": "https://github.com/kshitijk4poor",
-        "contributions": 6519,
+        "contributions": 6677,
         "name": "kshitij",
         "bio": "agents @NousResearch | gsoc'24 @honeynet",
         "blog": "https://www.kshitij.md",
@@ -2405,7 +2477,7 @@
         "login": "c2h5oh",
         "avatar": "https://avatars.githubusercontent.com/u/446070?v=4",
         "url": "https://github.com/c2h5oh",
-        "contributions": 3544,
+        "contributions": 4154,
         "name": "Maciej Lisiewski",
         "bio": null,
         "blog": null,
@@ -2427,7 +2499,7 @@
         "login": "unsupportedpastels",
         "avatar": "https://avatars.githubusercontent.com/u/274530371?v=4",
         "url": "https://github.com/unsupportedpastels",
-        "contributions": 2312,
+        "contributions": 2327,
         "name": "Mark S.",
         "bio": "Security Engineer | AI, infrastructure & vulnerability management | CISSP",
         "blog": null,
@@ -2438,7 +2510,7 @@
         "login": "BearHuddleston",
         "avatar": "https://avatars.githubusercontent.com/u/196404565?v=4",
         "url": "https://github.com/BearHuddleston",
-        "contributions": 2020,
+        "contributions": 2052,
         "name": "Bear Huddleston",
         "bio": "Staff Engineer, Core @nousresearch",
         "blog": null,
@@ -2449,7 +2521,7 @@
         "login": "alt-glitch",
         "avatar": "https://avatars.githubusercontent.com/u/52913345?v=4",
         "url": "https://github.com/alt-glitch",
-        "contributions": 1532,
+        "contributions": 1533,
         "name": "sidbing",
         "bio": "i like to build things.\r\nsometimes they break.\r\nother times they break other things.",
         "blog": "https://sidb.in",
@@ -2460,7 +2532,7 @@
         "login": "ghgoodreau",
         "avatar": "https://avatars.githubusercontent.com/u/25194960?v=4",
         "url": "https://github.com/ghgoodreau",
-        "contributions": 818,
+        "contributions": 841,
         "name": "hunty",
         "bio": "senior software engineer, pilot",
         "blog": "https://buildingcastl.es",
@@ -2471,7 +2543,7 @@
         "login": "yoniebans",
         "avatar": "https://avatars.githubusercontent.com/u/5584832?v=4",
         "url": "https://github.com/yoniebans",
-        "contributions": 746,
+        "contributions": 780,
         "name": "jonny",
         "bio": null,
         "blog": null,
@@ -2482,7 +2554,7 @@
         "login": "benbarclay",
         "avatar": "https://avatars.githubusercontent.com/u/413810?v=4",
         "url": "https://github.com/benbarclay",
-        "contributions": 702,
+        "contributions": 719,
         "name": "Ben Barclay",
         "bio": null,
         "blog": null,
@@ -2493,7 +2565,7 @@
         "login": "liuhao1024",
         "avatar": "https://avatars.githubusercontent.com/u/11816344?v=4",
         "url": "https://github.com/liuhao1024",
-        "contributions": 694,
+        "contributions": 696,
         "name": "liuhao1024",
         "bio": null,
         "blog": null,
@@ -2504,7 +2576,7 @@
         "login": "austinpickett",
         "avatar": "https://avatars.githubusercontent.com/u/260188?v=4",
         "url": "https://github.com/austinpickett",
-        "contributions": 595,
+        "contributions": 612,
         "name": "Austin Pickett",
         "bio": null,
         "blog": "https://www.austinkpickett.com",
@@ -2515,7 +2587,7 @@
         "login": "jquesnelle",
         "avatar": "https://avatars.githubusercontent.com/u/687076?v=4",
         "url": "https://github.com/jquesnelle",
-        "contributions": 586,
+        "contributions": 590,
         "name": "Jeffrey Quesnelle",
         "bio": "Co-Founder/CTO, Nous Research",
         "blog": "http://jeffq.com",
@@ -2581,7 +2653,7 @@
         "login": "Adolanium",
         "avatar": "https://avatars.githubusercontent.com/u/94890352?v=4",
         "url": "https://github.com/Adolanium",
-        "contributions": 309,
+        "contributions": 310,
         "name": null,
         "bio": "Here be Dragons.",
         "blog": null,
@@ -2592,7 +2664,7 @@
         "login": "jonpol01",
         "avatar": "https://avatars.githubusercontent.com/u/10163076?v=4",
         "url": "https://github.com/jonpol01",
-        "contributions": 293,
+        "contributions": 295,
         "name": "John Paul Soliva",
         "bio": "・Robotics Engineer\r\n・Electronic Architecture Designer\r\n・R&D technical strategy development",
         "blog": "https://jp.linkedin.com/in/john-paul-soliva-7b260095",
@@ -2636,7 +2708,7 @@
         "login": "100yenadmin",
         "avatar": "https://avatars.githubusercontent.com/u/239388517?v=4",
         "url": "https://github.com/100yenadmin",
-        "contributions": 229,
+        "contributions": 232,
         "name": "EVA",
         "bio": "Lead Engineer @electricsheephq ⚡️🐑",
         "blog": "https://www.electricsheephq.com",
@@ -2658,7 +2730,7 @@
         "login": "kvnloo",
         "avatar": "https://avatars.githubusercontent.com/u/7121943?v=4",
         "url": "https://github.com/kvnloo",
-        "contributions": 209,
+        "contributions": 211,
         "name": "Kevin Rajan",
         "bio": "cultivating human flourishing",
         "blog": null,
@@ -2724,7 +2796,7 @@
         "login": "geoza2000",
         "avatar": "https://avatars.githubusercontent.com/u/21243143?v=4",
         "url": "https://github.com/geoza2000",
-        "contributions": 144,
+        "contributions": 146,
         "name": "George Zaimis",
         "bio": null,
         "blog": null,
