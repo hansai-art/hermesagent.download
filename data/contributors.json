@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:57:27.358Z",
+  "generatedAt": "2026-12-22T06:52:57.077Z",
   "repo": "hansai-art/hermesagent.download",
   "total": 2,
   "contributors": [
@@ -2431,11 +2431,11 @@
   ],
   "activity": {
     "recentCommits30d": 72,
-    "lastCommitAt": "2026-12-20T07:47:43Z"
+    "lastCommitAt": "2026-12-21T08:38:11Z"
   },
   "stars": 0,
   "forks": 0,
-  "openIssues": 104,
+  "openIssues": 107,
   "upstream": {
     "repo": "NousResearch/hermes-agent",
     "total": 40,
@@ -2444,7 +2444,7 @@
         "login": "teknium1",
         "avatar": "https://avatars.githubusercontent.com/u/127238744?v=4",
         "url": "https://github.com/teknium1",
-        "contributions": 35825,
+        "contributions": 36114,
         "name": "Teknium",
         "bio": "Maximize Human Potential",
         "blog": null,
@@ -2455,7 +2455,7 @@
         "login": "kshitijk4poor",
         "avatar": "https://avatars.githubusercontent.com/u/82637225?v=4",
         "url": "https://github.com/kshitijk4poor",
-        "contributions": 6815,
+        "contributions": 6913,
         "name": "kshitij",
         "bio": "agents @NousResearch | gsoc'24 @honeynet",
         "blog": "https://www.kshitij.md",
@@ -2477,7 +2477,7 @@
         "login": "c2h5oh",
         "avatar": "https://avatars.githubusercontent.com/u/446070?v=4",
         "url": "https://github.com/c2h5oh",
-        "contributions": 4154,
+        "contributions": 4204,
         "name": "Maciej Lisiewski",
         "bio": null,
         "blog": null,
@@ -2499,7 +2499,7 @@
         "login": "unsupportedpastels",
         "avatar": "https://avatars.githubusercontent.com/u/274530371?v=4",
         "url": "https://github.com/unsupportedpastels",
-        "contributions": 2334,
+        "contributions": 2343,
         "name": "Mark S.",
         "bio": "Security Engineer | AI, infrastructure & vulnerability management | CISSP",
         "blog": null,
@@ -2510,7 +2510,7 @@
         "login": "BearHuddleston",
         "avatar": "https://avatars.githubusercontent.com/u/196404565?v=4",
         "url": "https://github.com/BearHuddleston",
-        "contributions": 2102,
+        "contributions": 2163,
         "name": "Bear Huddleston",
         "bio": "Staff Engineer, Core @nousresearch",
         "blog": null,
@@ -2521,7 +2521,7 @@
         "login": "alt-glitch",
         "avatar": "https://avatars.githubusercontent.com/u/52913345?v=4",
         "url": "https://github.com/alt-glitch",
-        "contributions": 1545,
+        "contributions": 1546,
         "name": "sidbing",
         "bio": "i like to build things.\r\nsometimes they break.\r\nother times they break other things.",
         "blog": "https://sidb.in",
@@ -2532,7 +2532,7 @@
         "login": "ghgoodreau",
         "avatar": "https://avatars.githubusercontent.com/u/25194960?v=4",
         "url": "https://github.com/ghgoodreau",
-        "contributions": 852,
+        "contributions": 858,
         "name": "hunty",
         "bio": "senior software engineer, pilot",
         "blog": "https://buildingcastl.es",
@@ -2587,7 +2587,7 @@
         "login": "jquesnelle",
         "avatar": "https://avatars.githubusercontent.com/u/687076?v=4",
         "url": "https://github.com/jquesnelle",
-        "contributions": 590,
+        "contributions": 596,
         "name": "Jeffrey Quesnelle",
         "bio": "Co-Founder/CTO, Nous Research",
         "blog": "http://jeffq.com",
@@ -2600,10 +2600,21 @@
         "url": "https://github.com/helix4u",
         "contributions": 481,
         "name": "Gille",
-        "bio": "Feel free to fix my mostly \"vibe coded\" code. I'm not a formally developer. I just tinker. \r\nBtw, I don't DM on Discord. Someone looks like me DMing you? Report",
+        "bio": "hi",
         "blog": "http://promptmeharder.com/",
         "company": "NousResearch",
         "location": "Utah"
+      },
+      {
+        "login": "victor-kyriazakos",
+        "avatar": "https://avatars.githubusercontent.com/u/93273468?v=4",
+        "url": "https://github.com/victor-kyriazakos",
+        "contributions": 464,
+        "name": null,
+        "bio": null,
+        "blog": null,
+        "company": null,
+        "location": null
       },
       {
         "login": "fangliquanflq",
@@ -2617,17 +2628,6 @@
         "location": null
       },
       {
-        "login": "KoNit-K",
-        "avatar": "https://avatars.githubusercontent.com/u/124019182?v=4",
-        "url": "https://github.com/KoNit-K",
-        "contributions": 331,
-        "name": "KoNit.",
-        "bio": "Life changes because of your actions and movement.",
-        "blog": null,
-        "company": null,
-        "location": "Remote"
-      },
-      {
         "login": "JoaoMarcos44",
         "avatar": "https://avatars.githubusercontent.com/u/87440198?v=4",
         "url": "https://github.com/JoaoMarcos44",
@@ -2637,6 +2637,17 @@
         "blog": null,
         "company": null,
         "location": "Brazil-Fortaleza"
+      },
+      {
+        "login": "KoNit-K",
+        "avatar": "https://avatars.githubusercontent.com/u/124019182?v=4",
+        "url": "https://github.com/KoNit-K",
+        "contributions": 331,
+        "name": "KoNit.",
+        "bio": "Life changes because of your actions and movement.",
+        "blog": null,
+        "company": null,
+        "location": "Remote"
       },
       {
         "login": "xxxigm",
@@ -2670,17 +2681,6 @@
         "blog": "https://jp.linkedin.com/in/john-paul-soliva-7b260095",
         "company": "@SeaosInc",
         "location": "Tokyo, Japan"
-      },
-      {
-        "login": "victor-kyriazakos",
-        "avatar": "https://avatars.githubusercontent.com/u/93273468?v=4",
-        "url": "https://github.com/victor-kyriazakos",
-        "contributions": 284,
-        "name": null,
-        "bio": null,
-        "blog": null,
-        "company": null,
-        "location": null
       },
       {
         "login": "erosika",
@@ -2730,7 +2730,7 @@
         "login": "kvnloo",
         "avatar": "https://avatars.githubusercontent.com/u/7121943?v=4",
         "url": "https://github.com/kvnloo",
-        "contributions": 212,
+        "contributions": 213,
         "name": "Kevin Rajan",
         "bio": "cultivating human flourishing",
         "blog": null,
@@ -2749,6 +2749,17 @@
         "location": null
       },
       {
+        "login": "afourniernv",
+        "avatar": "https://avatars.githubusercontent.com/u/254985780?v=4",
+        "url": "https://github.com/afourniernv",
+        "contributions": 189,
+        "name": "Alex Fournier",
+        "bio": "Agentic AI @ NVIDIA",
+        "blog": null,
+        "company": "NVIDIA",
+        "location": null
+      },
+      {
         "login": "HexLab98",
         "avatar": "https://avatars.githubusercontent.com/u/8422520?v=4",
         "url": "https://github.com/HexLab98",
@@ -2757,17 +2768,6 @@
         "bio": null,
         "blog": null,
         "company": null,
-        "location": null
-      },
-      {
-        "login": "afourniernv",
-        "avatar": "https://avatars.githubusercontent.com/u/254985780?v=4",
-        "url": "https://github.com/afourniernv",
-        "contributions": 185,
-        "name": "Alex Fournier",
-        "bio": "Agentic AI @ NVIDIA",
-        "blog": null,
-        "company": "NVIDIA",
         "location": null
       },
       {
