@@ -26,9 +26,9 @@
 | 🔍 近期實測驗證 | 0 |
 | 👥 貢獻者 | 2 |
 | ⭐ GitHub Stars | 0 |
-| 🔨 近 30 天更新 | 72 |
+| 🔨 近 30 天更新 | 71 |
 
-<sub>每日自動更新.最後更新 2026-12-23.原始資料:[/api/stats.json](https://hermesagent.download/api/stats.json)</sub>
+<sub>每日自動更新.最後更新 2026-12-24.原始資料:[/api/stats.json](https://hermesagent.download/api/stats.json)</sub>
 
 <!-- STATS:END -->
 
