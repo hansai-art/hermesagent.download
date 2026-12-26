@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:35:21.069Z",
+  "generatedAt": "2026-12-26T06:19:45.685Z",
   "repo": "hansai-art/hermesagent.download",
   "total": 2,
   "contributors": [
@@ -2431,11 +2431,11 @@
   ],
   "activity": {
     "recentCommits30d": 71,
-    "lastCommitAt": "2026-12-24T08:32:36Z"
+    "lastCommitAt": "2026-12-25T08:47:42Z"
   },
   "stars": 0,
   "forks": 0,
-  "openIssues": 111,
+  "openIssues": 114,
   "upstream": {
     "repo": "NousResearch/hermes-agent",
     "total": 40,
@@ -2444,7 +2444,7 @@
         "login": "teknium1",
         "avatar": "https://avatars.githubusercontent.com/u/127238744?v=4",
         "url": "https://github.com/teknium1",
-        "contributions": 36890,
+        "contributions": 37046,
         "name": "Teknium",
         "bio": "Maximize Human Potential",
         "blog": null,
@@ -2455,7 +2455,7 @@
         "login": "kshitijk4poor",
         "avatar": "https://avatars.githubusercontent.com/u/82637225?v=4",
         "url": "https://github.com/kshitijk4poor",
-        "contributions": 7085,
+        "contributions": 7153,
         "name": "kshitij",
         "bio": "agents @NousResearch | gsoc'24 @honeynet",
         "blog": "https://www.kshitij.md",
@@ -2510,7 +2510,7 @@
         "login": "BearHuddleston",
         "avatar": "https://avatars.githubusercontent.com/u/196404565?v=4",
         "url": "https://github.com/BearHuddleston",
-        "contributions": 2294,
+        "contributions": 2307,
         "name": "Bear Huddleston",
         "bio": "Staff Engineer, Core @nousresearch",
         "blog": null,
@@ -2521,7 +2521,7 @@
         "login": "alt-glitch",
         "avatar": "https://avatars.githubusercontent.com/u/52913345?v=4",
         "url": "https://github.com/alt-glitch",
-        "contributions": 1603,
+        "contributions": 1604,
         "name": "sidbing",
         "bio": "i like to build things.\r\nsometimes they break.\r\nother times they break other things.",
         "blog": "https://sidb.in",
@@ -2631,7 +2631,7 @@
         "login": "KoNit-K",
         "avatar": "https://avatars.githubusercontent.com/u/124019182?v=4",
         "url": "https://github.com/KoNit-K",
-        "contributions": 331,
+        "contributions": 332,
         "name": "KoNit.",
         "bio": "Life changes because of your actions and movement.",
         "blog": null,
