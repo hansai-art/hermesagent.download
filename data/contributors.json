@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:03:33.226Z",
+  "generatedAt": "2026-12-29T07:28:34.962Z",
   "repo": "hansai-art/hermesagent.download",
   "total": 2,
   "contributors": [
@@ -2431,11 +2431,11 @@
   ],
   "activity": {
     "recentCommits30d": 73,
-    "lastCommitAt": "2026-12-27T08:30:17Z"
+    "lastCommitAt": "2026-12-28T09:33:33Z"
   },
   "stars": 0,
   "forks": 0,
-  "openIssues": 117,
+  "openIssues": 121,
   "upstream": {
     "repo": "NousResearch/hermes-agent",
     "total": 40,
@@ -2444,7 +2444,7 @@
         "login": "teknium1",
         "avatar": "https://avatars.githubusercontent.com/u/127238744?v=4",
         "url": "https://github.com/teknium1",
-        "contributions": 37711,
+        "contributions": 38674,
         "name": "Teknium",
         "bio": "Maximize Human Potential",
         "blog": null,
@@ -2455,12 +2455,23 @@
         "login": "kshitijk4poor",
         "avatar": "https://avatars.githubusercontent.com/u/82637225?v=4",
         "url": "https://github.com/kshitijk4poor",
-        "contributions": 7219,
+        "contributions": 7322,
         "name": "kshitij",
         "bio": "agents @NousResearch | gsoc'24 @honeynet",
         "blog": "https://www.kshitij.md",
         "company": "@NousResearch",
         "location": "Delhi, India"
+      },
+      {
+        "login": "c2h5oh",
+        "avatar": "https://avatars.githubusercontent.com/u/446070?v=4",
+        "url": "https://github.com/c2h5oh",
+        "contributions": 4677,
+        "name": "Maciej Lisiewski",
+        "bio": null,
+        "blog": null,
+        "company": "Modna Inc.",
+        "location": "Toronto, Canada"
       },
       {
         "login": "OutThisLife",
@@ -2474,26 +2485,26 @@
         "location": "127.0.0.1"
       },
       {
-        "login": "c2h5oh",
-        "avatar": "https://avatars.githubusercontent.com/u/446070?v=4",
-        "url": "https://github.com/c2h5oh",
-        "contributions": 4233,
-        "name": "Maciej Lisiewski",
-        "bio": null,
-        "blog": null,
-        "company": "Modna Inc.",
-        "location": "Toronto, Canada"
-      },
-      {
         "login": "unsupportedpastels",
         "avatar": "https://avatars.githubusercontent.com/u/274530371?v=4",
         "url": "https://github.com/unsupportedpastels",
-        "contributions": 2688,
+        "contributions": 2698,
         "name": "Mark S.",
         "bio": "Security Engineer | AI, infrastructure & vulnerability management | CISSP",
         "blog": null,
         "company": "@NousResearch",
         "location": "NC, US"
+      },
+      {
+        "login": "BearHuddleston",
+        "avatar": "https://avatars.githubusercontent.com/u/196404565?v=4",
+        "url": "https://github.com/BearHuddleston",
+        "contributions": 2417,
+        "name": "Bear Huddleston",
+        "bio": "Staff Engineer, Core @nousresearch",
+        "blog": null,
+        "company": "@nousresearch",
+        "location": "United States"
       },
       {
         "login": "ethernet8023",
@@ -2505,17 +2516,6 @@
         "blog": "https://ethernet.computer",
         "company": "@nousresearch",
         "location": "Toronto, ON"
-      },
-      {
-        "login": "BearHuddleston",
-        "avatar": "https://avatars.githubusercontent.com/u/196404565?v=4",
-        "url": "https://github.com/BearHuddleston",
-        "contributions": 2372,
-        "name": "Bear Huddleston",
-        "bio": "Staff Engineer, Core @nousresearch",
-        "blog": null,
-        "company": "@nousresearch",
-        "location": "United States"
       },
       {
         "login": "alt-glitch",
@@ -2532,7 +2532,7 @@
         "login": "ghgoodreau",
         "avatar": "https://avatars.githubusercontent.com/u/25194960?v=4",
         "url": "https://github.com/ghgoodreau",
-        "contributions": 875,
+        "contributions": 885,
         "name": "hunty",
         "bio": "senior software engineer, pilot",
         "blog": "https://buildingcastl.es",
@@ -2565,7 +2565,7 @@
         "login": "liuhao1024",
         "avatar": "https://avatars.githubusercontent.com/u/11816344?v=4",
         "url": "https://github.com/liuhao1024",
-        "contributions": 702,
+        "contributions": 716,
         "name": "liuhao1024",
         "bio": null,
         "blog": null,
@@ -2609,7 +2609,7 @@
         "login": "victor-kyriazakos",
         "avatar": "https://avatars.githubusercontent.com/u/93273468?v=4",
         "url": "https://github.com/victor-kyriazakos",
-        "contributions": 464,
+        "contributions": 465,
         "name": null,
         "bio": null,
         "blog": null,
@@ -2620,9 +2620,20 @@
         "login": "fangliquanflq",
         "avatar": "https://avatars.githubusercontent.com/u/280272527?v=4",
         "url": "https://github.com/fangliquanflq",
-        "contributions": 373,
+        "contributions": 374,
         "name": null,
         "bio": null,
+        "blog": null,
+        "company": null,
+        "location": null
+      },
+      {
+        "login": "Adolanium",
+        "avatar": "https://avatars.githubusercontent.com/u/94890352?v=4",
+        "url": "https://github.com/Adolanium",
+        "contributions": 339,
+        "name": null,
+        "bio": "Here be Dragons.",
         "blog": null,
         "company": null,
         "location": null
@@ -2631,7 +2642,7 @@
         "login": "KoNit-K",
         "avatar": "https://avatars.githubusercontent.com/u/124019182?v=4",
         "url": "https://github.com/KoNit-K",
-        "contributions": 335,
+        "contributions": 338,
         "name": "KoNit.",
         "bio": "Life changes because of your actions and movement.",
         "blog": null,
@@ -2650,17 +2661,6 @@
         "location": "Brazil-Fortaleza"
       },
       {
-        "login": "Adolanium",
-        "avatar": "https://avatars.githubusercontent.com/u/94890352?v=4",
-        "url": "https://github.com/Adolanium",
-        "contributions": 329,
-        "name": null,
-        "bio": "Here be Dragons.",
-        "blog": null,
-        "company": null,
-        "location": null
-      },
-      {
         "login": "xxxigm",
         "avatar": "https://avatars.githubusercontent.com/u/54813621?v=4",
         "url": "https://github.com/xxxigm",
@@ -2675,12 +2675,23 @@
         "login": "jonpol01",
         "avatar": "https://avatars.githubusercontent.com/u/10163076?v=4",
         "url": "https://github.com/jonpol01",
-        "contributions": 296,
+        "contributions": 299,
         "name": "John Paul Soliva",
         "bio": "・Robotics Engineer\r\n・Electronic Architecture Designer\r\n・R&D technical strategy development",
         "blog": "https://jp.linkedin.com/in/john-paul-soliva-7b260095",
         "company": "@SeaosInc",
         "location": "Tokyo, Japan"
+      },
+      {
+        "login": "itpartypattaya",
+        "avatar": "https://avatars.githubusercontent.com/u/260779083?v=4",
+        "url": "https://github.com/itpartypattaya",
+        "contributions": 274,
+        "name": "Anton V",
+        "bio": null,
+        "blog": "https://itparty.club",
+        "company": null,
+        "location": "Pattaya"
       },
       {
         "login": "erosika",
@@ -2697,23 +2708,12 @@
         "login": "100yenadmin",
         "avatar": "https://avatars.githubusercontent.com/u/239388517?v=4",
         "url": "https://github.com/100yenadmin",
-        "contributions": 251,
+        "contributions": 256,
         "name": "EVA",
         "bio": "Lead Engineer @electricsheephq ⚡️🐑",
         "blog": "https://www.electricsheephq.com",
         "company": "@electricsheephq",
         "location": "Tokyo"
-      },
-      {
-        "login": "itpartypattaya",
-        "avatar": "https://avatars.githubusercontent.com/u/260779083?v=4",
-        "url": "https://github.com/itpartypattaya",
-        "contributions": 248,
-        "name": "Anton V",
-        "bio": null,
-        "blog": "https://itparty.club",
-        "company": null,
-        "location": "Pattaya"
       },
       {
         "login": "dokterdok",
@@ -2730,7 +2730,7 @@
         "login": "kvnloo",
         "avatar": "https://avatars.githubusercontent.com/u/7121943?v=4",
         "url": "https://github.com/kvnloo",
-        "contributions": 217,
+        "contributions": 223,
         "name": "Kevin Rajan",
         "bio": "cultivating human flourishing",
         "blog": null,
@@ -2774,7 +2774,7 @@
         "login": "dskwe",
         "avatar": "https://avatars.githubusercontent.com/u/6286305?v=4",
         "url": "https://github.com/dskwe",
-        "contributions": 157,
+        "contributions": 159,
         "name": null,
         "bio": null,
         "blog": null,
@@ -2785,7 +2785,7 @@
         "login": "briandevans",
         "avatar": "https://avatars.githubusercontent.com/u/252620095?v=4",
         "url": "https://github.com/briandevans",
-        "contributions": 149,
+        "contributions": 151,
         "name": "Brian D. Evans",
         "bio": "AI-first builder & investor. Founder, BDE Ventures (Inc. 500). Co-founder, Advising.com. Shipping AI agents since '18. 40 Under 40.",
         "blog": "https://briandevans.com",
@@ -2807,7 +2807,7 @@
         "login": "kokhlo",
         "avatar": "https://avatars.githubusercontent.com/u/47825603?v=4",
         "url": "https://github.com/kokhlo",
-        "contributions": 138,
+        "contributions": 139,
         "name": "Konstantin Khlopkov",
         "bio": "33 y.o. fullstack tech lead. \r\n\r\nRepo is under construction. Stay tuned :)",
         "blog": null,
@@ -2818,7 +2818,7 @@
         "login": "Finn763",
         "avatar": "https://avatars.githubusercontent.com/u/165816600?v=4",
         "url": "https://github.com/Finn763",
-        "contributions": 127,
+        "contributions": 129,
         "name": null,
         "bio": null,
         "blog": null,
@@ -2829,7 +2829,7 @@
         "login": "chelsealong",
         "avatar": "https://avatars.githubusercontent.com/u/14966750?v=4",
         "url": "https://github.com/chelsealong",
-        "contributions": 121,
+        "contributions": 123,
         "name": "Jialong(Bruce) Li",
         "bio": "Jialong Li\r\nAI Engineer in finance",
         "blog": null,
@@ -2848,6 +2848,17 @@
         "location": null
       },
       {
+        "login": "LeonSGP43",
+        "avatar": "https://avatars.githubusercontent.com/u/154585401?v=4",
+        "url": "https://github.com/LeonSGP43",
+        "contributions": 108,
+        "name": "LeonSGP",
+        "bio": null,
+        "blog": null,
+        "company": null,
+        "location": null
+      },
+      {
         "login": "DavidMetcalfe",
         "avatar": "https://avatars.githubusercontent.com/u/80915?v=4",
         "url": "https://github.com/DavidMetcalfe",
@@ -2857,17 +2868,6 @@
         "blog": null,
         "company": null,
         "location": "Canada"
-      },
-      {
-        "login": "LeonSGP43",
-        "avatar": "https://avatars.githubusercontent.com/u/154585401?v=4",
-        "url": "https://github.com/LeonSGP43",
-        "contributions": 107,
-        "name": "LeonSGP",
-        "bio": null,
-        "blog": null,
-        "company": null,
-        "location": null
       },
       {
         "login": "SHL0MS",
